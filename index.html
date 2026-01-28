@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>🌱 Calculadora de CO₂</title>
+
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+
+  <body>
+    <main class="container">
+      <header>
+        <h1>🌱 Calculadora de Emissão de CO₂</h1>
+        <p>
+          Escolha um transporte e uma rota para calcular o impacto ambiental.
+        </p>
+      </header>
+
+      <!-- Transporte -->
+      <section class="card">
+        <h2>🚦 Meio de Transporte</h2>
+
+        <select id="transportSelect">
+          <option value="">Selecione...</option>
+        </select>
+      </section>
+
+      <!-- Rotas -->
+      <section class="card">
+        <h2>🗺️ Rota</h2>
+
+        <select id="routeSelect">
+          <option value="">Selecione...</option>
+        </select>
+      </section>
+
+      <!-- Botão -->
+      <button id="calculateBtn">Calcular Emissão</button>
+
+      <!-- Resultado -->
+      <section class="result" id="resultBox">
+        <h2>📌 Resultado</h2>
+        <p id="resultText">Escolha opções acima para calcular.</p>
+      </section>
+
+      <!-- Comparação -->
+      <section class="card">
+        <h2>📊 Comparação entre Transportes</h2>
+        <div id="comparisonBox"></div>
+      </section>
+
+      <!-- Gráfico -->
+      <section class="card">
+        <h2>📉 Gráfico de Emissão</h2>
+        <canvas id="emissionChart" width="400" height="250"></canvas>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <p>
+        🌱 Projeto Carbon Calculator — Desenvolvido com ♥ para Dio - By Mayara
+        Centeno
+      </p>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="js/routes-data.js"></script>
+    <script src="js/config.js"></script>
+    <script src="js/calculator.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/app.js"></script>
+  </body>
+</html>
